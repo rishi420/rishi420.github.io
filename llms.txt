@@ -1,0 +1,15 @@
+# RiverFlow Apps (Warif Rishi)
+
+> Simple, private apps for iPhone, iPad and Apple TV by independent iOS developer Warif Rishi. The apps do their work on the device, so files are not uploaded to a website.
+
+- Developer page on the App Store: https://apps.apple.com/my/developer/warif-rishi/id992104775
+- Website: https://rishi420.github.io/
+
+## Apps
+
+- [PDF Merge](https://rishi420.github.io/pdf-merge/): merge and split PDFs on iPhone and iPad, turn photos into PDF and scan paper. Works offline. Details: https://rishi420.github.io/pdf-merge/llms.txt
+- [PDF Pencil](https://rishi420.github.io/pdf-pencil/): fill out PDF forms, sign documents and write on PDFs with your finger or Apple Pencil. Details: https://rishi420.github.io/pdf-pencil/llms.txt
+- [Reader](https://rishi420.github.io/reader/): text to speech for PDFs, web articles and scanned pages; 50+ voices in 35+ languages, background play. Details: https://rishi420.github.io/reader/llms.txt
+- [Live Text Scanner](https://rishi420.github.io/live-text-scanner/): scan text from paper, photos, PDFs, barcodes and QR codes, then edit and share it. Details: https://rishi420.github.io/live-text-scanner/llms.txt
+- [Chore Wall](https://rishi420.github.io/chore-wall/): chore chart and rewards app for kids that runs on the parent's iPhone. Details: https://rishi420.github.io/chore-wall/llms.txt
+- [Private Player](https://rishi420.github.io/private-player/): media player for Apple TV that plays MKV, AVI, WMV, FLAC and more, behind a passcode. Details: https://rishi420.github.io/private-player/llms.txt

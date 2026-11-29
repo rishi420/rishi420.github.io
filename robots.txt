@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rishi420.github.io/sitemap.xml
+Sitemap: https://rishi420.github.io/pdf-merge/sitemap.xml
+Sitemap: https://rishi420.github.io/pdf-pencil/sitemap.xml
+Sitemap: https://rishi420.github.io/reader/sitemap.xml
+Sitemap: https://rishi420.github.io/live-text-scanner/sitemap.xml
+Sitemap: https://rishi420.github.io/chore-wall/sitemap.xml
+Sitemap: https://rishi420.github.io/private-player/sitemap.xml
