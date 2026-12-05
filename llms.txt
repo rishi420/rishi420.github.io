@@ -7,7 +7,7 @@
 
 ## Apps
 
-- [PDF Merge](https://rishi420.github.io/pdf-merge/): merge and split PDFs on iPhone and iPad, turn photos into PDF and scan paper. Works offline. Details: https://rishi420.github.io/pdf-merge/llms.txt
+- [PDF Merge](https://rishi420.github.io/pdf-merge/): merge, split and compress PDFs on iPhone and iPad, turn photos into PDF and scan paper. Works offline. Guide: https://rishi420.github.io/pdf-merge/compress-pdf-on-iphone.html. Details: https://rishi420.github.io/pdf-merge/llms.txt
 - [PDF Pencil](https://rishi420.github.io/pdf-pencil/): fill out PDF forms, sign documents and write on PDFs with your finger or Apple Pencil. Details: https://rishi420.github.io/pdf-pencil/llms.txt
 - [Reader](https://rishi420.github.io/reader/): text to speech for PDFs, web articles and scanned pages; 50+ voices in 35+ languages, background play. Details: https://rishi420.github.io/reader/llms.txt
 - [Live Text Scanner](https://rishi420.github.io/live-text-scanner/): scan text from paper, photos, PDFs, barcodes and QR codes, then edit and share it. Details: https://rishi420.github.io/live-text-scanner/llms.txt
